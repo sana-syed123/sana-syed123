@@ -1,4 +1,3 @@
-<img width="1145" height="1374" alt="side png" src="https://github.com/user-attachments/assets/1a88e12f-780e-42c8-b6dd-24cdbead30d6" />
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=180&section=header&text=Sana%20Syed&fontColor=ffffff&fontSize=50&desc=CS%20%28AI%29%20Undergraduate&descSize=18&descAlignY=70" />
 </p>
