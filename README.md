@@ -2,21 +2,60 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=180&section=header&text=Sana%20Syed&fontColor=ffffff&fontSize=50&desc=CS%20%28AI%29%20Undergraduate&descSize=18&descAlignY=70" />
 </p>
 
-<p align="center">
-  Computer Science (AI) undergraduate at APU, seeking Software Engineering, Machine Learning and AI Engineering internships
-</p>
+## 🎯 About Me
+<table>
+<tr>
+<td width="55%">
 
-## 🚀 Featured Projects
-**[ScamSentinel MY](https://github.com/sana-syed123/Scam-Sentinel-)** - Agentic AI platform for real-time scam detection using FastAPI, React, Gemini and RAG, built for the MyAI Future Hackathon.
+```js
+const sana = {
+  role: "CS with AI Undergraduate",
+  location: "Kuala Lumpur, Malaysia",
 
-**Credit Card Fraud Detection** - Random Forest with SMOTE and tuning, reaching 0.84 fraud recall on 284,807 transactions.
+  building: [
+    "Agentic AI fraud detection",
+    "ML classifiers",
+  ],
 
-**[HR Attrition Analysis](https://github.com/sana-syed123/HR-Attrition-Analytics-Statistical-Analysis-ML-Based-Risk-Scoring-in-R)** - Data cleaning, Chi-Square tests, Decision Tree and Random Forest risk scoring in R.
+  learning: [
+    "Machine Learning",
+    "RAG and Agentic AI",
+    "Data Analysis",
+  ],
+
+  tech: {
+    languages: ["Python", "Java", "C#", "R", "SQL"],
+    backend: ["FastAPI"],
+    frontend: ["React", "Tailwind"],
+    ml: ["scikit-learn"],
+  },
+};
+```
+
+> Programs are meant to be read by humans and only incidentally for computers to execute. - Donald Knuth
+
+</td>
+<td width="45%">
+
+<img src="side.png" width="100%" />
+
+</td>
+</tr>
+</table>
 
 ## 🔗 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sana-syed-198979277)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanasyed0604@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sana-syed.vercel.app)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sana-syed-198979277"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sanasyed0604@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://sana-syed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
 
 ## 🛠️ Tech Stack
 ![skills](https://skillicons.dev/icons?i=py,java,cs,cpp,r,mysql,js,html,css,react,fastapi,tailwind,firebase,docker,git,github,vscode)
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![ggplot2](https://img.shields.io/badge/ggplot2-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![NASM](https://img.shields.io/badge/NASM-Assembly-555555?style=flat-square)
