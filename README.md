@@ -60,3 +60,10 @@ const sana = {
 ![ggplot2](https://img.shields.io/badge/ggplot2-276DC3?style=flat-square&logo=r&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![NASM](https://img.shields.io/badge/NASM-Assembly-555555?style=flat-square)
+## 📊 GitHub Analytics
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sana-syed123/sana-syed123/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" />
+  <img src="https://raw.githubusercontent.com/sana-syed123/sana-syed123/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="48%" />
+  <img src="https://raw.githubusercontent.com/sana-syed123/sana-syed123/main/profile-summary-card-output/tokyonight/3-stats.svg" width="48%" />
+  <img src="https://raw.githubusercontent.com/sana-syed123/sana-syed123/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" />
+</p>
