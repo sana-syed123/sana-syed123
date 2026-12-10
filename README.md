@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Computer+Science+%28AI%29+Undergraduate+at+APU;Machine+Learning+%7C+Agentic+AI+%7C+Data+Analysis;Seeking+SWE+%2F+ML+%2F+AI+Engineering+internships" />
+  Computer Science (AI) undergraduate at APU, seeking Software Engineering, Machine Learning and AI Engineering internships
 </p>
 
 ## 🚀 Featured Projects
-<p align="center">
-  <a href="https://github.com/sana-syed123/Scam-Sentinel-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sana-syed123&repo=Scam-Sentinel-&theme=tokyonight" /></a>
-  <a href="https://github.com/sana-syed123/HR-Attrition-Analytics-Statistical-Analysis-ML-Based-Risk-Scoring-in-R"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sana-syed123&repo=HR-Attrition-Analytics-Statistical-Analysis-ML-Based-Risk-Scoring-in-R&theme=tokyonight" /></a>
-  <a href="https://github.com/sana-syed123/APU-CAR-SERVICE-MANAGEMENT-SYSTEM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sana-syed123&repo=APU-CAR-SERVICE-MANAGEMENT-SYSTEM&theme=tokyonight" /></a>
-</p>
+**[ScamSentinel MY](https://github.com/sana-syed123/Scam-Sentinel-)** - Agentic AI platform for real-time scam detection using FastAPI, React, Gemini and RAG, built for the MyAI Future Hackathon.
+
+**Credit Card Fraud Detection** - Random Forest with SMOTE and tuning, reaching 0.84 fraud recall on 284,807 transactions.
+
+**[HR Attrition Analysis](https://github.com/sana-syed123/HR-Attrition-Analytics-Statistical-Analysis-ML-Based-Risk-Scoring-in-R)** - Data cleaning, Chi-Square tests, Decision Tree and Random Forest risk scoring in R.
 
 ## 🔗 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sana-syed-198979277)
@@ -20,9 +20,3 @@
 
 ## 🛠️ Tech Stack
 ![skills](https://skillicons.dev/icons?i=py,java,cs,cpp,r,mysql,js,html,css,react,fastapi,tailwind,firebase,docker,git,github,vscode)
-
-## 📊 GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sana-syed123&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sana-syed123&layout=compact&theme=tokyonight" />
-</p>
